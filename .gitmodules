@@ -1,3 +1,6 @@
 [submodule "libmysql"]
 	path = libmysql
 	url = ../../cpp-port/libmysql
+[submodule "libmariadb"]
+	path = libmariadb
+	url = ../../cpp-port/libmariadb
